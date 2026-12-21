@@ -18,4 +18,26 @@ class Solution(object):
             to_move.next = previous.next
             previous.next = to_move
         return dummy.next
-        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -18,5 +18,34 @@ class Solution(object):
             prev = first
             first = first.next 
         return dummy.next
-        
-        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
